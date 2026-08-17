@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@import "./styles/hero.css";
+@import "./styles/why.css";
+@import "./styles/products.css";
+@import "./styles/experience.css";
+@import "./styles/materials.css";
+@import "./styles/testimonials.css";
+@import "./styles/footer.css";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+

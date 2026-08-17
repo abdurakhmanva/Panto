@@ -1,0 +1,117 @@
+.materials-section {
+  width: 100%;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  padding: 300px 70px;
+  box-sizing: border-box;
+  background: #fff;
+  overflow: hidden;
+}
+
+.materials-content {
+  width: 42%;
+  flex-shrink: 0;
+}
+
+.materials-label {
+  display: block;
+  margin-bottom: 18px;
+  color: #e88b1a;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 3px;
+}
+
+.materials-content h2 {
+  margin: 0 0 25px;
+  color: #222;
+  font-size: 50px;
+  line-height: 1.15;
+  font-weight: 600;
+}
+
+.materials-content p {
+  width: 430px;
+  margin: 0 0 28px;
+  color: #777;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.materials-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  color: #e88b1a;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.materials-images {
+  position: relative;
+  width: 600px;
+  height: 520px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.materials-images .materials-bg {
+  position: absolute;
+  width: 400px;
+  height: 360px;
+  right: -90px;
+  top:20px;
+  margin: 0;
+  padding: 0;
+  object-fit: cover;
+  border-radius: 20px;
+  z-index: 1;
+}
+
+.materials-images .materials-img-small-top {
+  position: absolute;
+  width: 280px !important;
+  height: 350px !important;
+  left: -300px;
+  top: 30px;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  object-fit: cover;
+  border-radius: 0 !important;
+  display: block;
+  z-index: 3;
+}
+
+.materials-images .materials-img-small-bottom {
+  position: absolute;
+  width: 335px !important;
+  height: 455px !important;
+  left: -330px;
+  top: 380px;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  object-fit: cover;
+  border-radius: 0 !important;
+  display: block;
+  z-index: 3;
+}
+
+.materials-images .materials-img-main {
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  right: -80px;
+  top: 100px;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  object-fit: cover;
+  border-radius: 0 !important;
+  display: block;
+  z-index: 4;
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.14);
+}

@@ -1,0 +1,148 @@
+.hero {
+  width: 100%;
+  height: 120vh;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  color: white;
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 27px 55px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.nav-menu {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.nav-menu i {
+  font-size: 16px;
+  margin-left: 4px;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.nav-menu span {
+  font-size: 20px;
+}
+
+.cart {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-icon {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+.cart-notification {
+  position: absolute;
+  top: -1px;
+  right: -8px;
+  width: 30px;
+  height: 25px;
+  object-fit: contain;
+}
+
+
+.hero-content {
+  position: absolute;
+  top: 104px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 80px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.hero-content p {
+  margin-top: 18px;
+  font-size: 24px;
+  line-height: 160%;
+  font-weight: 400;
+  color: #c9c9c9e3;
+}
+
+.search-box {
+  width: 400px;
+  height: 60px;
+  margin: 58px auto 0;
+  display: flex;
+  align-items: center;
+  padding-left: 17px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 42px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.search-box input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.search-box button {
+  width: 32px;
+  height: 32px;
+  margin-right: 15px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-box button img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+}

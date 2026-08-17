@@ -1,0 +1,48 @@
+.why-section {
+  width: 100%;
+  min-height: 320px;
+  background: white;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  padding: 80px;
+  box-sizing: border-box;
+}
+
+.why-title h2 {
+  margin: 0;
+  font-size: 42px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #222;
+}
+
+.why-card h3 {
+  margin: 0 0 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #222;
+}
+
+.why-card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.9;
+  color: #666;
+}
+
+.why-card a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+  color: #f59a0a;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.why-card a img {
+  width: 36px;
+  height: auto;
+  object-fit: contain;
+}
